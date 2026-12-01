@@ -19,7 +19,7 @@ connectDB();
 app.use(express.static(path.join(__dirname, "public")));
 
 // Employee API
-const employeeRoutes = require("./routes/employeeRoute");
+const employeeRoutes = require("./routes/employeeRoutes");
 
 app.use("/api/employees", employeeRoutes);
 
